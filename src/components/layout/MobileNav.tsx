@@ -35,7 +35,7 @@ export function MobileNav() {
             <Link
               href="/home-value"
               onClick={() => setOpen(false)}
-              className="mt-4 rounded-lg bg-gold px-4 py-3 text-center font-medium text-navy"
+              className="mt-4 rounded-lg bg-gold px-4 py-3 text-center font-medium text-white"
             >
               Get Home Value
             </Link>

@@ -15,9 +15,9 @@ export function TalviLogo({ size = 22, className = "" }: TalviLogoProps) {
       className={className}
     >
       <title>TALVI</title>
-      <rect x="0" y="0" width="12" height="32" fill="#c9a962" />
-      <rect x="15" y="0" width="17" height="13" fill="#c9a962" />
-      <rect x="15" y="17" width="17" height="15" fill="#c9a962" />
+      <rect x="0" y="0" width="12" height="32" fill="#dc2826" />
+      <rect x="15" y="0" width="17" height="13" fill="#dc2826" />
+      <rect x="15" y="17" width="17" height="15" fill="#dc2826" />
     </svg>
   );
 }

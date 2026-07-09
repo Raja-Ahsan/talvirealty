@@ -548,7 +548,7 @@ export function HomePage() {
               Whether you&apos;re buying property or building a career, Talvi Realty is committed to raising the standard of real estate representation.
             </p>
             <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-              <Link href="/search-homes" className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-8 font-semibold text-navy">
+              <Link href="/search-homes" className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-8 font-semibold text-white">
                 <Search className="h-4 w-4" /> Search Homes
               </Link>
               <Link href="/contact" className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-white/25 px-8 font-semibold text-white hover:bg-white/10">

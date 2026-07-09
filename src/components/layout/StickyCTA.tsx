@@ -17,7 +17,7 @@ export function StickyCTA() {
         </a>
         <Link
           href="/contact"
-          className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-gold py-3 text-sm font-semibold text-navy"
+          className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-gold py-3 text-sm font-semibold text-white"
         >
           <MessageCircle className="h-4 w-4" />
           Contact

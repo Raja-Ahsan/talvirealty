@@ -30,7 +30,7 @@ export default function SearchHomesPage() {
               href={IDX.basicSearch}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-12 items-center gap-2 rounded-xl bg-gold px-6 font-semibold text-navy"
+              className="inline-flex h-12 items-center gap-2 rounded-xl bg-gold px-6 font-semibold text-white"
             >
               <Search className="h-4 w-4" />
               Basic Search

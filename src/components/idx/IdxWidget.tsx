@@ -89,7 +89,7 @@ function FeaturedListingsFallback() {
               className="object-cover transition-transform duration-500 group-hover:scale-105"
               sizes="(max-width: 768px) 100vw, 33vw"
             />
-            <div className="absolute left-3 top-3 rounded-lg bg-gold px-3 py-1 text-xs font-bold text-navy">
+            <div className="absolute left-3 top-3 rounded-lg bg-gold px-3 py-1 text-xs font-bold text-white">
               Featured
             </div>
           </div>

@@ -128,7 +128,7 @@ export function PropertySearchBar({
 
         <button
           type="submit"
-          className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-8 text-sm font-semibold text-navy transition-colors hover:bg-gold-light lg:shrink-0"
+          className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-gold px-8 text-sm font-semibold text-white transition-colors hover:bg-gold-light lg:shrink-0"
         >
           <Search className="h-4 w-4" />
           Search

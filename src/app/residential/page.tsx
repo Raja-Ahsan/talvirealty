@@ -29,7 +29,7 @@ export default function ResidentialPage() {
             Buying or selling a home is one of the largest financial decisions most people make.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/search-homes" className="rounded-xl bg-gold px-6 py-3 font-semibold text-navy">
+            <Link href="/search-homes" className="rounded-xl bg-gold px-6 py-3 font-semibold text-white">
               Search Homes
             </Link>
             <Link href="/contact" className="rounded-xl border border-white/25 px-6 py-3 font-semibold text-white hover:bg-white/10">

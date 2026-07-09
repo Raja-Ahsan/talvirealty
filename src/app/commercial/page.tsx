@@ -24,7 +24,7 @@ export default function CommercialPage() {
             Commercial Real Estate Brokerage Services
           </h1>
           <div className="mt-8 flex gap-3">
-            <Link href="/contact" className="rounded-xl bg-gold px-6 py-3 font-semibold text-navy">
+            <Link href="/contact" className="rounded-xl bg-gold px-6 py-3 font-semibold text-white">
               Schedule Consultation
             </Link>
             <Link href="/investment" className="rounded-xl border border-white/25 px-6 py-3 font-semibold text-white">

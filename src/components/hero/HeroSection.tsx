@@ -83,7 +83,7 @@ export function HeroSection() {
             <motion.div variants={item} className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Link
                 href="/search-homes"
-                className="group relative inline-flex h-12 items-center justify-center gap-2 overflow-hidden rounded-xl bg-gold px-8 text-sm font-semibold text-navy shadow-lg transition-all hover:bg-gold-light hover:shadow-xl"
+                className="group relative inline-flex h-12 items-center justify-center gap-2 overflow-hidden rounded-xl bg-gold px-8 text-sm font-semibold text-white shadow-lg transition-all hover:bg-gold-light hover:shadow-xl"
               >
                 <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/30 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
                 Explore Properties
